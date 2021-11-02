@@ -1,7 +1,9 @@
 # CSU EB, California State University East Bay 
 # Computer Science Class, CS 230. computing & social responsibility
 # Professor Lynne L. Grewe
-# Group 10, Jason Cooper and Phuong Tran
+# Group 10 members 
+# Jason Cooper
+# Phuong Tran
 
 
 _**_Item 1A : Business Plan Company Name _**_
