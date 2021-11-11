@@ -74,7 +74,7 @@ Item 3 : Ethics Policy Board
 
 **Biography, Jason**
 
-**Biography, Phuong**
+**Biography, Phuong** (Test)
 
 **Item 4A : Experimentation & Priorities, Experimentation (to test OKRs of Strategy)**
 
