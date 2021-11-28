@@ -94,9 +94,6 @@ Ethical standards when developing computer vision as a responsibility for Mango 
 Being responsible when developing computer vision code, software and safety as a top priority. Also, having a active or understanding of software cycle development is a plus to reaching our goals.
 Item 3 : Ethics Policy Board
 
-**Biography, Jason**
-
-**Biography, Phuong** (Test)
 
 **Item 4 : Experimentation & Priorities**
 
