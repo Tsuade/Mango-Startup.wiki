@@ -77,6 +77,7 @@ Rapport
 **Item 3: Ethic's policy**
 
 Item 3 : Ethics Policy Board
+
 1. First board member I would want is Julie C. Norris from her credentials, experiences, and interests in technology. What stands out the most was college degrees in economics, MBA, or J.D. She seems the best person for the board from her experiences in consulting in computers to other software companies.
 
 2. Kylie Taitano seems a good choice for having a diversity in education or background to make a better work environment. She has her BS in Computer Science at UC San Diego and works as a software engineer for Intuit ProConnect Group. I think that having a diverse work environment is best for creative ideas overall.
