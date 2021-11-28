@@ -6,6 +6,7 @@
 # Phuong Tran
 
 Item 1 : Business Plan
+
 _**_Item 1A : Business Plan Company Name _**_
 
 The company name is Mango as our tech startup for group 10 as it's easy to remember and relatable. Our team is called Group 10, with Jason Cooper(me) and Phuong Tran.
