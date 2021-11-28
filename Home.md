@@ -27,6 +27,12 @@ The purpose for our startup is to be as attractive to people enough to show it c
 
 Ways for Mango to gain exposure may include Capture the flag, Conferences, or coding competitions,. Making contracts with the government in some way may help diversify of making money. Working with other companies through a business to business approach is another way to make revenue. Being well known by marketing to spread Mango's brand with banks or advertisement is another to increase Mango's reputation.
 
+Item 1.D Biography, Jason
+My name is Jason Cooper
+This is my Junior year for CSU East Bay and currently a Computer Science student.
+
+Item 1.D Biography, Phuong
+My name is Phuong Tran, and this is my second year at CSU EastBay
 **Item 1E : Business Plan Strategy The 5 OKR's**
 
 The five ORK's that Mango may use
@@ -46,6 +52,8 @@ Proficiency
 Capacity
 Creativity
 
+Item 2:  Cultural Policy
+
 **Item 2A : Cultural Policy, Core Values**
 
 Mango should have core values for being attractive or well known. Reputation is a great asset for having great aesthetics to the public may be a plus. Values may include a deep understanding and aptitude in computer science. The software that we would want to develop would be an app that helps deaf people understand American Sign Language through computer vision.
@@ -63,6 +71,16 @@ Fearless
 Knowledge
 Rapport
 
+Item 3: Ethic's policy
+
+Item 3 : Ethics Policy Board
+1. First board member I would want is Julie C. Norris from her credentials, experiences, and interests in technology. What stands out the most was college degrees in economics, MBA, or J.D. She seems the best person for the board from her experiences in consulting in computers to other software companies.
+
+2. Kylie Taitano seems a good choice for having a diversity in education or background to make a better work environment. She has her BS in Computer Science at UC San Diego and works as a software engineer for Intuit ProConnect Group. I think that having a diverse work environment is best for creative ideas overall.
+
+3. Ran Libeskind-Hada is the Professor and Department Chair, Department of Computer Science at Harvey Mudd College. He has a A.B. applied mathematics from Harvard University and both MS and PhD in computer science from the university of Illinois at Urbana-Champaign. His interst with optical networking or algorithms is good to have while engaging with innovative undergraduate curricula in computer science.
+
+
 **Item 3 : Ethics Policy, Core Items**
 
 Advancing Computer Vision as a field in computer science to have a better understanding for the concept. Making sure our code is clean, well-documented, and made professionally with good coding habits.
@@ -77,6 +95,16 @@ Item 3 : Ethics Policy Board
 
 **Biography, Phuong** (Test)
 
+Item 4 : Experimentation & Priorities
+
 **Item 4A : Experimentation & Priorities, Experimentation (to test OKRs of Strategy)**
 
 **1/** Create a well-designed Experimentation System that included the strategy, roadmap, and prioritization methodology of Mango in a detailed, specific, and unambiguous way. (The strategy enables the team to know what are the main company objectives that they are optimizing towards and how to gauge the success of the tests). **2/** Embracing failure and investing to learn: the leader needs to create a working environment that is comfortable with taking small risks to either validate that an idea is worth pursuing or learn from the behavior. **3/** The team members from the product manager to the designers, analysts, and developers will need to be trained in using a singular framework and language, so they will have enough skills required for their fields. **4/** Data-driven decision making-Impactful and valid experiments will require accessible data sources to quantify the benchmark performance to measure any experiment’s results against. This data allows the teams to make objective observations from the experiments and correctly project the value of the wins as well as the impact of experimentation as a whole.
+
+Item 5: Presentation
+
+Item 5A: YouTube Presentation
+
+Item 5B: Class Presentation
+
+ 
