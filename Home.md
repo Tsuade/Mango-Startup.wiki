@@ -4,6 +4,7 @@
 # Group 10 members 
 # Jason Cooper
 # Phuong Tran
+# Alberto Romero
 
 **Item 1 : Business Plan**
 
