@@ -93,7 +93,6 @@ Building a ethical approach in computer vision when making our code, testing, an
 A deeper knowledge of developing computer vision in the company as better insight is always good. Improving our skills, code, or programming as professionally as possible.
 Ethical standards when developing computer vision as a responsibility for Mango in the public
 Being responsible when developing computer vision code, software and safety as a top priority. Also, having a active or understanding of software cycle development is a plus to reaching our goals.
-Item 3 : Ethics Policy Board
 
 
 **Item 4 : Experimentation & Priorities**
