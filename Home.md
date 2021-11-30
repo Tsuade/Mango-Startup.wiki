@@ -36,6 +36,9 @@ This is my Junior year for CSU East Bay and currently a Computer Science student
 
 My name is Phuong Tran, and this is my second year at CSU EastBay
 
+**Item 1.D Biography, Alberto**
+Alberto is a member of group 10 for CS 230
+
 **Item 1E : Business Plan Strategy The 5 OKR's**
 
 The five ORK's that Mango may use
