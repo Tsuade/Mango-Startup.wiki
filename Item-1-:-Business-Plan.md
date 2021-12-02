@@ -45,9 +45,4 @@ The five ORK's that Mango may use
 
 **Item 1F : Business Plan Slogan**
 
-Computer Vision
-Reputation
-Aesthetics
-Proficiency
-Capacity
-Creativity
+Proficiency and Capacity in computer science
