@@ -44,11 +44,11 @@ Alberto is a member of group 10 for CS 230
 
 The five ORK's that Mango may use
 
-The first OKR would be making Mango to stand out as a brand by attracting other's through it's marketing
-Host Hackathons, organize Capture-the-Flag, or conferences to build exposure to the public.
-Build on what business model that works best for Mango to grow and maintain stability.
-Make attractive/appealing website to generate traffic. Wix.com or other website hosts are a good start by having a presence online. YouTube, Instagram, or website traffic are good examples.
-Look for investors for the startup Mango as this would help a lot with quarterly reviews to start generating revenue.
+1. The first OKR would be making Mango to stand out as a brand by attracting other's through it's marketing
+2. Host Hackathons, organize Capture-the-Flag, or conferences to build exposure to the public.
+3. Build on what business model that works best for Mango to grow and maintain stability.
+4. Make attractive/appealing website to generate traffic. Wix.com or other website hosts are a good start by having a presence online. YouTube, Instagram, or website traffic are good examples.
+5. Look for investors for the startup Mango as this would help a lot with quarterly reviews to start generating revenue.
 
 **Item 1F : Business Plan Slogan**
 
