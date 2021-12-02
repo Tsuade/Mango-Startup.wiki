@@ -10,4 +10,4 @@ Mango's company startup culture should be up-to-date with today's standards whil
 
 Item 2C : Cultural Policy Summary
 
-Aesthetics Mastery Greatness Fearless Knowledge Rapport
+Aesthetics, Mastery, Greatness, Fearless, Knowledge, Rapport
