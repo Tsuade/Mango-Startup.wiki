@@ -2,11 +2,11 @@
 
 **Item 3 : Ethics Policy Board**
 
-First board member I would want is Julie C. Norris from her credentials, experiences, and interests in technology. What stands out the most was college degrees in economics, MBA, or J.D. She seems the best person for the board from her experiences in consulting in computers to other software companies.
+First board member, I would want is Julie C. Norris from her credentials, experiences, and interests in technology. What stands out the most was college degrees in economics, MBA, or J.D. She seems the best person for the board from her experiences in consulting in computers to other software companies.
 
-Kylie Taitano seems a good choice for having a diversity in education or background to make a better work environment. She has her BS in Computer Science at UC San Diego and works as a software engineer for Intuit ProConnect Group. I think that having a diverse work environment is best for creative ideas overall.
+Second board member, Kylie Taitano seems a good choice for having a diversity in education or background to make a better work environment. She has her BS in Computer Science at UC San Diego and works as a software engineer for Intuit ProConnect Group. I think that having a diverse work environment is best for creative ideas overall.
 
-Ran Libeskind-Hada is the Professor and Department Chair, Department of Computer Science at Harvey Mudd College. He has a A.B. applied mathematics from Harvard University and both MS and PhD in computer science from the university of Illinois at Urbana-Champaign. His interst with optical networking or algorithms is good to have while engaging with innovative undergraduate curricula in computer science.
+Third board member, Ran Libeskind-Hada is the Professor and Department Chair, Department of Computer Science at Harvey Mudd College. He has a A.B. applied mathematics from Harvard University and both MS and PhD in computer science from the university of Illinois at Urbana-Champaign. His interst with optical networking or algorithms is good to have while engaging with innovative undergraduate curricula in computer science.
 
 **Item 3 : Ethics Policy, Core Items**
 
